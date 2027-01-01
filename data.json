@@ -1,9 +1,9 @@
 {
   "status": "online",
-  "total_records": 161,
+  "total_records": 160,
   "history": [
     {
-      "date": "1 ธันวาคม 2569",
+      "date": "17 ธันวาคม 2569",
       "first_prize": "605203",
       "front_three": [
         "062",
@@ -2081,58 +2081,6 @@
         "364"
       ],
       "last_two": "22"
-    },
-    {
-      "date": "16 มีนาคม 2563",
-      "first_prize": "503446",
-      "front_three": [
-        "258",
-        "726"
-      ],
-      "last_three": [
-        "404",
-        "661"
-      ],
-      "last_two": "77"
-    },
-    {
-      "date": "1 มีนาคม 2563",
-      "first_prize": "875938",
-      "front_three": [
-        "294",
-        "328"
-      ],
-      "last_three": [
-        "597",
-        "780"
-      ],
-      "last_two": "98"
-    },
-    {
-      "date": "16 กุมภาพันธ์ 2563",
-      "first_prize": "781403",
-      "front_three": [
-        "515",
-        "952"
-      ],
-      "last_three": [
-        "030",
-        "918"
-      ],
-      "last_two": "94"
-    },
-    {
-      "date": "1 กุมภาพันธ์ 2563",
-      "first_prize": "589227",
-      "front_three": [
-        "259",
-        "552"
-      ],
-      "last_three": [
-        "375",
-        "927"
-      ],
-      "last_two": "06"
     }
   ]
 }
